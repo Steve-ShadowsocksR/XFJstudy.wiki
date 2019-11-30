@@ -1,1 +1,1 @@
-欢迎来到小飞机海外学习助手~Welcome,Nice to meet you!
+本群托管地址已转移至新地址：https://1282176680.gitbook.io 欢迎收藏以防迷路哦！
