@@ -1,1 +1,1 @@
-本群托管地址已转移至新地址：https://1282176680.gitbook.io 欢迎收藏以防迷路哦！
+本群托管地址已转移至新地址：https://xfjstudy.gitbook.io 欢迎收藏以防迷路哦！
